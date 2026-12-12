@@ -3,7 +3,7 @@
 // The joke works because it borrows the reassuring voice of a game
 // tutorial ("you can save anywhere") and then breaks that promise at
 // the one place adults actually dread. The dentist's chair becomes a
-// boss arena you cannot pause, and "eleven months ago" quietly admits
+// boss arena you cannot pause, and "eleven months ago" quietly admits,
 // the player has been avoiding the appointment for almost a year --
 // the checkpoint is not missing, it is just embarrassingly old.
 // That specific, slightly-too-honest number is the punchline: every
